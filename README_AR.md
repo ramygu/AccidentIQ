@@ -8,7 +8,7 @@
 
 [English](README.md) · **العربية**
 
-<img src="docs/images/cover.jpg" width="100%" alt="نظرة عامة على AccidentIQ">
+<img src="docs/images/hero.jpg" width="100%" alt="نظرة عامة على AccidentIQ">
 
 </div>
 
@@ -24,16 +24,44 @@
 
 ## شاشات التطبيق
 
-| الشاشة | ما تقدّمه |
-| --- | --- |
-| **الكرة الأرضية** | معدلات وفيات الطرق في 185 دولة من 2000 إلى 2023، على كرة ثلاثية الأبعاد أو خريطة مسطحة. |
-| **المقارنة** | دولتان جنبًا إلى جنب: نسبة المعدلين والترتيب العالمي والتغيّر منذ عام 2000. |
-| **توقّع الشدة** | 34 سيناريو جاهزًا مع الاحتمالات الأربعة والعوامل المؤثرة. |
-| **فيديوهات الحوادث** | تحديد لحظة الاصطدام وقراءة المشهد وتقدير الشدة، مع 19 مقطعًا مرفقًا وإمكانية إضافة مقطعك. |
-| **إحصاءات أمريكا** | أرقام وطنية موزونة حسب السنة والعامل واليوم والساعة. |
-| **عن النموذج** | ما يقدّره النموذج وكيف تعلّم ومدى دقته، بلغة بسيطة. |
-
-<img src="docs/images/predict.jpg" width="49%" alt="شاشة توقّع الشدة"> <img src="docs/images/videos.jpg" width="49%" alt="شاشة فيديوهات الحوادث">
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/images/globe.jpg" width="100%" alt="الكرة الأرضية"><br>
+      <strong>الكرة الأرضية</strong><br>
+      معدلات وفيات الطرق في 185 دولة من 2000 إلى 2023، بعرض ثلاثي الأبعاد أو مسطح.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/images/compare.jpg" width="100%" alt="المقارنة"><br>
+      <strong>المقارنة</strong><br>
+      دولتان جنبًا إلى جنب، مع الترتيب العالمي والتغيّر منذ عام 2000.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/images/predict.jpg" width="100%" alt="توقّع الشدة"><br>
+      <strong>توقّع الشدة</strong><br>
+      34 سيناريو جاهزًا مع الاحتمالات الأربعة والعوامل المؤثرة.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/images/videos.jpg" width="100%" alt="فيديوهات الحوادث"><br>
+      <strong>فيديوهات الحوادث</strong><br>
+      تحديد لحظة الاصطدام وتقدير الشدة، مع 19 مقطعًا مرفقًا.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/images/insights.jpg" width="100%" alt="إحصاءات أمريكا"><br>
+      <strong>إحصاءات أمريكا</strong><br>
+      أرقام وطنية موزونة حسب السنة والعامل واليوم والساعة.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/images/about.jpg" width="100%" alt="عن النموذج"><br>
+      <strong>عن النموذج</strong><br>
+      ما يقدّره النموذج وكيف تعلّم ومدى دقته.
+    </td>
+  </tr>
+</table>
 
 ## طريقة العمل
 
@@ -88,8 +116,6 @@ open dist/AccidentIQ.app
 ## الوثائق
 
 - [تقرير المشروع بالعربية](reports/AccidentIQ_Report_AR.md) و[بالإنجليزية](reports/AccidentIQ_Report_EN.md)
-- [الشرح الكامل للمشروع (PDF)](reports/AccidentIQ_Explanation_AR.pdf)
-- العرض التقديمي: [PDF](reports/AccidentIQ_Presentation_EN.pdf) و[PowerPoint](reports/AccidentIQ_Presentation_EN.pptx)
 - [توثيق النموذج](road_accident_ml_starter/README_AR.md)
 - [مصادر البيانات والمقاطع وتراخيصها](THIRD_PARTY_NOTICES.md)
 

@@ -14,7 +14,7 @@
 
 **English** · [العربية](README_AR.md)
 
-<img src="docs/images/cover.jpg" width="100%" alt="AccidentIQ overview">
+<img src="docs/images/hero.jpg" width="100%" alt="AccidentIQ overview">
 
 </div>
 
@@ -32,16 +32,44 @@ video is sent to a cloud service. The interface is available in English and Arab
 
 ## The app
 
-| Globe | Compare |
-| :---: | :---: |
-| <img src="docs/images/globe.jpg" alt="3D globe of road death rates"> | <img src="docs/images/compare.jpg" alt="Comparison of two countries"> |
-| Road death rates for 185 countries, 2000–2023, on a 3D globe or flat map, with ranking and country details. | Two countries side by side: rate ratio, world rank, change since 2000 and trend. |
-| **Predict Severity** | **Crash Videos** |
-| <img src="docs/images/predict.jpg" alt="Severity prediction for a scenario"> | <img src="docs/images/videos.jpg" alt="Crash video analysis"> |
-| 34 ready-made scenarios with the four probabilities and the factors that move the risk. | Finds the moment of impact in a clip, reads the scene and estimates severity. 19 clips included, or add your own. |
-| **US Insights** | **About the Model** |
-| <img src="docs/images/insights.jpg" alt="US crash statistics"> | <img src="docs/images/about.jpg" alt="Model explanation"> |
-| Survey-weighted national figures by year, risk factor, day and hour. | What the model estimates, how it learned and how accurate it is, in plain words. |
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/images/globe.jpg" width="100%" alt="Globe"><br>
+      <strong>Globe</strong><br>
+      Road death rates for 185 countries, 2000–2023, in 3D or on a flat map.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/images/compare.jpg" width="100%" alt="Compare"><br>
+      <strong>Compare</strong><br>
+      Two countries side by side, with world rank and change since 2000.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/images/predict.jpg" width="100%" alt="Predict Severity"><br>
+      <strong>Predict Severity</strong><br>
+      34 ready-made scenarios, four probabilities and what moves the risk.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/images/videos.jpg" width="100%" alt="Crash Videos"><br>
+      <strong>Crash Videos</strong><br>
+      Finds the impact in a clip and estimates severity. 19 clips included.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/images/insights.jpg" width="100%" alt="US Insights"><br>
+      <strong>US Insights</strong><br>
+      Survey-weighted national figures by year, risk factor, day and hour.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/images/about.jpg" width="100%" alt="About the Model"><br>
+      <strong>About the Model</strong><br>
+      What it estimates, how it learned and how accurate it is.
+    </td>
+  </tr>
+</table>
 
 ## How it works
 
@@ -161,8 +189,6 @@ AccidentIQ/
 ## Documents
 
 - [Project report (English)](reports/AccidentIQ_Report_EN.md) · [Project report (Arabic)](reports/AccidentIQ_Report_AR.md)
-- [Full explanation of the project (Arabic, PDF)](reports/AccidentIQ_Explanation_AR.pdf)
-- Presentation: [PDF](reports/AccidentIQ_Presentation_EN.pdf) · [PowerPoint](reports/AccidentIQ_Presentation_EN.pptx)
 - [Model documentation](road_accident_ml_starter/README.md)
 
 ## Data sources
