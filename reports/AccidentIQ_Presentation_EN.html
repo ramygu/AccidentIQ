@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AccidentIQ — 10-Slide Liquid Glass Presentation</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #000000;
+      --glass-bg: rgba(255, 255, 255, 0.06);
+      --glass-border: rgba(255, 255, 255, 0.16);
+      --glass-highlight: rgba(255, 255, 255, 0.28);
+      --text-primary: rgba(255, 255, 255, 0.96);
+      --text-secondary: rgba(255, 255, 255, 0.64);
+      --cyan: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 18% 12%, rgba(56, 189, 248, 0.08), transparent 42%),
+                  radial-gradient(circle at 84% 86%, rgba(167, 139, 250, 0.07), transparent 45%),
+                  #000000;
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      user-select: none;
+    }
+    .stage-wrap {
+      position: relative;
+      width: min(95vw, calc((100vh - 104px) * 16 / 9));
+      aspect-ratio: 16 / 9;
+      border-radius: 22px;
+      overflow: hidden;
+      background: #030407;
+      border: 1px solid var(--glass-border);
+      box-shadow:
+        0 30px 90px rgba(0, 0, 0, 0.85),
+        inset 0 1px 0 var(--glass-highlight);
+    }
+    .slide-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      transition: opacity 220ms ease, transform 220ms ease;
+    }
+    .slide-img.fading {
+      opacity: 0.15;
+      transform: scale(0.992);
+    }
+    .progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2.5px;
+      background: linear-gradient(90deg, #4cc9f0, #8b6eff, #2ee6a6);
+      box-shadow: 0 0 12px rgba(76, 201, 240, 0.7);
+      transition: width 260ms ease;
+      z-index: 40;
+    }
+    .grid-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 5, 10, 0.88);
+      backdrop-filter: blur(28px) saturate(150%);
+      -webkit-backdrop-filter: blur(28px) saturate(150%);
+      display: none;
+      flex-direction: column;
+      padding: 28px 36px;
+      z-index: 30;
+      overflow-y: auto;
+    }
+    .grid-overlay.open { display: flex; }
+    .grid-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    .grid-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 16px;
+    }
+    .thumb-card {
+      border-radius: 16px;
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      cursor: pointer;
+      transition: transform 150ms ease, border-color 150ms ease;
+    }
+    .thumb-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(76, 201, 240, 0.7);
+    }
+    .thumb-card.active {
+      border-color: #ffffff;
+      box-shadow: 0 0 20px rgba(76, 201, 240, 0.35);
+    }
+    .thumb-card img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+    }
+    .thumb-meta {
+      padding: 8px 12px;
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.84);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .dock {
+      margin-top: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--glass-bg);
+      backdrop-filter: blur(26px) saturate(150%);
+      -webkit-backdrop-filter: blur(26px) saturate(150%);
+      border: 1px solid var(--glass-border);
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+    .btn {
+      appearance: none;
+      border: 1px solid transparent;
+      background: rgba(255, 255, 255, 0.07);
+      color: var(--text-primary);
+      font: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 140ms ease;
+    }
+    .btn:hover {
+      background: rgba(255, 255, 255, 0.15);
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+    .btn.active {
+      background: #ffffff;
+      color: #000000;
+    }
+    .pills {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .pill {
+      width: 28px;
+      height: 26px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-secondary);
+      font-size: 11px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      cursor: pointer;
+      transition: all 140ms ease;
+    }
+    .pill:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.14);
+    }
+    .pill.current {
+      background: #ffffff;
+      color: #000000;
+      border-color: #ffffff;
+      box-shadow: 0 2px 10px rgba(255, 255, 255, 0.28);
+    }
+    .sep {
+      width: 1px;
+      height: 18px;
+      background: rgba(255, 255, 255, 0.14);
+      margin: 0 2px;
+    }
+    .notes-drawer {
+      position: fixed;
+      bottom: 82px;
+      width: min(860px, 92vw);
+      padding: 18px 22px;
+      border-radius: 20px;
+      background: rgba(10, 12, 18, 0.86);
+      backdrop-filter: blur(30px) saturate(160%);
+      -webkit-backdrop-filter: blur(30px) saturate(160%);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.82), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      display: none;
+      user-select: text;
+      z-index: 20;
+    }
+    .notes-drawer.open { display: block; }
+    .notes-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .notes-tag {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--cyan);
+      text-transform: uppercase;
+    }
+    .notes-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+    .notes-list {
+      padding-left: 18px;
+      color: rgba(255, 255, 255, 0.84);
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .notes-list li + li { margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar" style="width: 10%"></div>
+
+  <div class="stage-wrap" id="stageWrap">
+    <img id="slideImg" class="slide-img" src="slides_en/slide_01.png" alt="AccidentIQ Slide" />
+  </div>
+
+  <div class="grid-overlay" id="gridOverlay">
+    <div class="grid-head">
+      <div style="font-size: 18px; font-weight: 700; letter-spacing: -0.02em;">AccidentIQ · Slide Overview (10 Slides)</div>
+      <button class="btn" onclick="toggleGrid()">Close (G)</button>
+    </div>
+    <div class="grid-cards" id="gridCards"></div>
+  </div>
+
+  <div class="notes-drawer" id="notesDrawer">
+    <div class="notes-head">
+      <div>
+        <div class="notes-tag" id="notesTag">SLIDE 01 · OVERVIEW</div>
+        <div class="notes-title" id="notesTitle">AccidentIQ</div>
+      </div>
+      <button class="btn" onclick="toggleNotes()">Close (N)</button>
+    </div>
+    <ul class="notes-list" id="notesList"></ul>
+  </div>
+
+  <div class="dock">
+    <button class="btn" onclick="step(-1)" title="Previous Slide (←)">← Prev</button>
+    <div class="pills" id="pills"></div>
+    <button class="btn" onclick="step(1)" title="Next Slide (→ or Space)">Next →</button>
+    <div class="sep"></div>
+    <button class="btn" id="gridBtn" onclick="toggleGrid()" title="Slide Grid Overview (G)">Grid (G)</button>
+    <button class="btn" id="notesBtn" onclick="toggleNotes()" title="Toggle Speaker Notes (N)">Notes (N)</button>
+    <button class="btn" onclick="toggleFullscreen()" title="Fullscreen (F)">Fullscreen (F)</button>
+  </div>
+
+  <script>
+    const SLIDES = [
+  {
+    "num": 1,
+    "src": "slides_en/slide_01.png",
+    "tag": "OVERVIEW",
+    "title": "AccidentIQ — Crash Severity & Global Road Risk Intelligence",
+    "notes": [
+      "Welcome to AccidentIQ: a native macOS SwiftUI and Python Hybrid AI application engineered in an authentic dark Liquid Glass aesthetic.",
+      "AccidentIQ combines global WHO road-mortality analytics across 185 countries, real-time conditional crash-injury prediction powered by CRSS Hybrid 2.0, on-device Apple Vision dashcam video analysis, and bilingual English/Arabic support.",
+      "Key headline benchmarks: trained and evaluated on 752,334 NHTSA CRSS person records (2019–2024), achieving 92.64% selective triage accuracy, 0.9585 fatal ROC-AUC, and 4.13 ms local inference latency."
+    ]
+  },
+  {
+    "num": 2,
+    "src": "slides_en/slide_02.png",
+    "tag": "PROBLEM & OBJECTIVES",
+    "title": "Problem Definition, Scientific Scope & Objectives",
+    "notes": [
+      "Road traffic injuries claim ~1.22 million lives annually worldwide, while millions of police-reported crashes create urgent triage challenges.",
+      "Crucially, AccidentIQ solves a tightly scoped scientific task: estimating conditional 4-class KABCO injury severity given observable crash-time attributes — never forecasting whether a crash will occur, and never ingesting post-outcome variables like hospitalization or towing.",
+      "Our five engineering objectives span calibrated 4-class risk scoring, selective triage with explicit abstention, counterfactual XAI drivers, on-device Apple Vision dashcam analysis, and global-to-national contextualization."
+    ]
+  },
+  {
+    "num": 3,
+    "src": "slides_en/slide_03.png",
+    "tag": "SYSTEM ARCHITECTURE",
+    "title": "End-to-End 5-Stage Hybrid Architecture",
+    "notes": [
+      "AccidentIQ follows a five-stage decoupled pipeline with zero external cloud dependencies.",
+      "Stages 1 and 2 ingest multi-year NHTSA CRSS tables, WHO mortality feeds, and curated dashcam clips, applying strict chronological splitting (2019–2023 development, 2024 unseen test) and leakage removal.",
+      "Stages 3, 4, and 5 train the CRSS Hybrid 2.0 ensemble, verify artifacts via SHA-256 checksums, serve predictions locally over 127.0.0.1 via ml_server.py alongside on-device Apple Vision, and render six interactive SwiftUI Liquid Glass workspaces."
+    ]
+  },
+  {
+    "num": 4,
+    "src": "slides_en/slide_04.png",
+    "tag": "DATA ENGINEERING",
+    "title": "Multi-Source Datasets & Anti-Leakage Engineering",
+    "notes": [
+      "Our primary ML dataset comprises 752,334 person-level NHTSA CRSS records from 318,965 police-sampled US crashes (representing 36.34M survey-weighted crashes across 2019–2024).",
+      "To measure genuine prospective generalization across vehicle fleet changes, we hold out all 121,431 records from calendar year 2024 strictly as an untouched test set.",
+      "All 24 retained features are observable at the crash scene (53.7% Person & Protection, 36.2% Vehicle & Crash, 10.1% Road & Time), while leaky fields (HOSPITAL, MAX_SEV, *_IM imputations, TOWED, WEIGHT) are permanently excluded."
+    ]
+  },
+  {
+    "num": 5,
+    "src": "slides_en/slide_05.png",
+    "tag": "HYBRID AI MODEL",
+    "title": "CRSS Hybrid 2.0 — Tabular ResNet + CatBoost + Calibration",
+    "notes": [
+      "CRSS Hybrid 2.0 pairs two complementary tabular paradigms: a 615,049-parameter PyTorch Entity-Embedding Tabular ResNet (21 learned embedding tables + 4 Pre-Norm residual blocks) and a depth-8, 1,024-tree CatBoost gradient booster.",
+      "Their log-probabilities are blended (0.45 ResNet / 0.55 CatBoost) and calibrated with vector temperature scaling (T = 0.9910) on temporal Valid B, driving Top-Label ECE down to 0.0065.",
+      "Downstream, a Selective Triage policy classifies confident cases (<=0.17 Uninjured, >=0.81 Injured) while explicitly abstaining in the 0.17–0.81 ambiguous band, paired with a high-recall Severe Alert trigger at >=0.25."
+    ]
+  },
+  {
+    "num": 6,
+    "src": "slides_en/slide_06.png",
+    "tag": "2024 EVALUATION",
+    "title": "Verified 2024 Holdout Performance & Release Gates",
+    "notes": [
+      "On 121,431 unseen 2024 person records, CRSS Hybrid 2.0 passes 7 out of 7 automated release gates.",
+      "It achieves 92.64% unweighted (94.30% survey-weighted) selective triage accuracy at 56.36% coverage, 0.9042 severe/fatal ROC-AUC (0.9325 weighted), 0.9585 fatal ROC-AUC, and 0.5510 multiclass log-loss — outperforming ResNet-only, CatBoost-only, and Hybrid v1.0 across every metric.",
+      "End-to-end reliability is backed by 143/143 passing automated tests (84 Swift XCTests + 59 Python pytests) and 4.13 ms single-case CPU inference."
+    ]
+  },
+  {
+    "num": 7,
+    "src": "slides_en/slide_07.png",
+    "tag": "SCREENS 01 & 02",
+    "title": "Global 3D/2D Risk Atlas & Head-to-Head Country Comparison",
+    "notes": [
+      "Screen 01 renders an interactive 3D SceneKit Earth and 2D Equirectangular Atlas covering 185 countries across 2000–2023 WHO and World Bank series, controlled by a floating Liquid Glass TimeBar and metric pills.",
+      "Selecting any country opens a detailed drawer with WHO point estimates, 95% confidence bounds, absolute death tolls, male/female disparity ratios, and regional rankings.",
+      "Screen 02 enables side-by-side comparison of any two nations (such as Iraq vs. Sweden), computing live rate ratios, head-to-head metric tapes, and synchronized 24-year historical trajectories."
+    ]
+  },
+  {
+    "num": 8,
+    "src": "slides_en/slide_08.png",
+    "tag": "SCREEN 03",
+    "title": "Predict Severity Workspace & Counterfactual XAI",
+    "notes": [
+      "Screen 03 brings CRSS Hybrid 2.0 directly to analysts with 34 curated crash presets and full manual editing across all 24 crash, vehicle, restraint, and roadway inputs.",
+      "The Hero Verdict renders a 270-degree calibrated P(Injured) arc gauge, selective triage badge, severe alert indicator, and a 4-class KABCO probability strip.",
+      "Crucially, explain.py computes up to 14 road-user-coherent counterfactual perturbations in real time (9.29 ms total), explaining why a prediction is high or low alongside interactive single-factor sensitivity profiles."
+    ]
+  },
+  {
+    "num": 9,
+    "src": "slides_en/slide_09.png",
+    "tag": "SCREEN 04",
+    "title": "On-Device Crash Video Analysis & Liquid Glass Cinema Theater",
+    "notes": [
+      "Screen 04 runs a 100% private, on-device Apple Vision computer-vision pipeline: dense optical flow, a 5-signal impact peak detector, VNClassifyImageRequest scene lighting/weather detection, and VNRecognizeTextRequest dashcam timestamp and speed HUD OCR.",
+      "The redesigned Liquid Glass Cinema Theater features an edge-to-edge 16:9 AVPlayerLayer stage, custom floating glass transport bar with an impact-marked scrubber, 3 extracted keyframes (Approach, Peak Impact, Post-Impact), and a sensitive-footage ClipCover privacy shield.",
+      "Users can explore 19 bundled real-world clips or drag-and-drop custom MP4/MOV dashcam files, inspect counterfactual 'What if?' risk cards, edit signal provenance overrides, and review tailored crash-avoidance lessons."
+    ]
+  },
+  {
+    "num": 10,
+    "src": "slides_en/slide_10.png",
+    "tag": "SCREENS 05 & 06 · ROADMAP",
+    "title": "US National Insights, Live Model Audit, Bilingual UX & Roadmap",
+    "notes": [
+      "Screen 05 synthesizes 36.34M weighted US crashes, 13.88M injured persons, and 226.4K fatalities into interactive 15-factor risk rankings and a 7x24 Day-of-Week by Hour risk heatmap.",
+      "Screen 06 connects directly to the live /meta endpoint to audit active calibration parameters, release gates, and leakage exclusions, while the entire app toggles seamlessly between English (LTR) and Arabic (RTL).",
+      "Finally, we transparently document current geographic and monocular Vision limitations alongside our next milestones: native CoreML/ANE export, YOLO/RT-DETR time-to-collision tracking, MENA regional recalibration, and ordinal conformal intervals."
+    ]
+  }
+];
+    let idx = 0;
+
+    const imgEl = document.getElementById("slideImg");
+    const progressBar = document.getElementById("progressBar");
+    const pillsEl = document.getElementById("pills");
+    const gridOverlay = document.getElementById("gridOverlay");
+    const gridCards = document.getElementById("gridCards");
+    const gridBtn = document.getElementById("gridBtn");
+    const notesDrawer = document.getElementById("notesDrawer");
+    const notesBtn = document.getElementById("notesBtn");
+    const notesTag = document.getElementById("notesTag");
+    const notesTitle = document.getElementById("notesTitle");
+    const notesList = document.getElementById("notesList");
+
+    SLIDES.forEach((s, i) => {
+      const b = document.createElement("button");
+      b.className = "pill";
+      b.textContent = String(s.num).padStart(2, "0");
+      b.onclick = () => go(i);
+      pillsEl.appendChild(b);
+
+      const card = document.createElement("div");
+      card.className = "thumb-card";
+      card.innerHTML = `<img src="${s.src}" alt="Slide ${s.num}"/><div class="thumb-meta">${String(s.num).padStart(2,"0")} · ${s.title}</div>`;
+      card.onclick = () => { go(i); if (gridOverlay.classList.contains("open")) toggleGrid(); };
+      gridCards.appendChild(card);
+
+      const pre = new Image();
+      pre.src = s.src;
+    });
+
+    function render(animate = false) {
+      const s = SLIDES[idx];
+      if (animate) {
+        imgEl.classList.add("fading");
+        setTimeout(() => {
+          imgEl.src = s.src;
+          imgEl.alt = `Slide ${String(s.num).padStart(2, "0")} — ${s.title}`;
+          imgEl.classList.remove("fading");
+        }, 110);
+      } else {
+        imgEl.src = s.src;
+        imgEl.alt = `Slide ${String(s.num).padStart(2, "0")} — ${s.title}`;
+      }
+      progressBar.style.width = `${((idx + 1) / SLIDES.length) * 100}%`;
+      Array.from(pillsEl.children).forEach((el, i) => {
+        el.classList.toggle("current", i === idx);
+      });
+      Array.from(gridCards.children).forEach((el, i) => {
+        el.classList.toggle("active", i === idx);
+      });
+      notesTag.textContent = `SLIDE ${String(s.num).padStart(2, "0")} / 10 · ${s.tag}`;
+      notesTitle.textContent = s.title;
+      notesList.innerHTML = "";
+      s.notes.forEach(line => {
+        const li = document.createElement("li");
+        li.textContent = line;
+        notesList.appendChild(li);
+      });
+    }
+
+    function go(nextIdx) {
+      const target = (nextIdx + SLIDES.length) % SLIDES.length;
+      const changed = target !== idx;
+      idx = target;
+      render(changed);
+    }
+
+    function step(delta) {
+      go(idx + delta);
+    }
+
+    function toggleGrid() {
+      const open = gridOverlay.classList.toggle("open");
+      gridBtn.classList.toggle("active", open);
+    }
+
+    function toggleNotes() {
+      const open = notesDrawer.classList.toggle("open");
+      notesBtn.classList.toggle("active", open);
+    }
+
+    function toggleFullscreen() {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen?.();
+      } else {
+        document.exitFullscreen?.();
+      }
+    }
+
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight" || e.key === " " || e.key === "PageDown") {
+        e.preventDefault();
+        step(1);
+      } else if (e.key === "ArrowLeft" || e.key === "PageUp") {
+        e.preventDefault();
+        step(-1);
+      } else if (e.key === "Home") {
+        go(0);
+      } else if (e.key === "End") {
+        go(SLIDES.length - 1);
+      } else if (e.key === "g" || e.key === "G") {
+        toggleGrid();
+      } else if (e.key === "Escape") {
+        if (gridOverlay.classList.contains("open")) toggleGrid();
+        if (notesDrawer.classList.contains("open")) toggleNotes();
+      } else if (e.key === "n" || e.key === "N") {
+        toggleNotes();
+      } else if (e.key === "f" || e.key === "F") {
+        toggleFullscreen();
+      }
+    });
+
+    render(false);
+  </script>
+</body>
+</html>

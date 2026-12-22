@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Xcode / Swift build products and per-user state
+/Build/
+/Logs/
+/Index.noindex/
+/info.plist
+/OpenQuickly-ReferencedFrameworks.index-v1.xml
+xcuserdata/
+*.xcuserstate
+.build/
+.swiftpm/
+DerivedData/
+RoadRiskAtlas/dist/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Raw NHTSA CRSS CSV files (about 4 GB, several over GitHub's 100 MB limit).
+# Download them again as described in README.md; the joined table is in the repository.
+road_accident_ml_starter/data/crss/raw/
+
+# Download cache of prepare_world_data.py (re-created with --refresh)
+RoadRiskAtlas/tools/cache/
+
+# Secrets (none are used; kept as a safeguard)
+.env
+.env.*

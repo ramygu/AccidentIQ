@@ -1,0 +1,26 @@
+{
+  "written_at_utc": "2026-12-11T21:56:43.375470+00:00",
+  "splits": {
+    "train": "2019-2022",
+    "valid_a": "2023 January-June (early stopping, blend weight)",
+    "valid_b": "2023 July-December (temperature, decision thresholds, importances)",
+    "test": "2024 (scored once, after freezing)"
+  },
+  "rows": {
+    "train": 513363,
+    "valid_a": 56869,
+    "valid_b": 60671,
+    "test": 121431
+  },
+  "data_sha256": "703320c1a1e2c5cc329da9594ea7bc784f0c6f519950dbcda9cb95776a0003f2",
+  "triage_target_accuracy_on_valid_b": 0.93,
+  "gates_on_test": {
+    "selective_triage_accuracy_min": 0.9,
+    "selective_triage_coverage_min": 0.5,
+    "selective_triage_balanced_accuracy_min": 0.8,
+    "severe_binary_accuracy_min": 0.9,
+    "severe_binary_roc_auc_min": 0.85
+  },
+  "quick": false,
+  "notes": "Test year 2024 is scored once by train_hybrid.py after all artifacts are hashed."
+}

@@ -1,0 +1,799 @@
+{
+  "brand": "CRSS Hybrid",
+  "version": "1.0",
+  "model_type": "hybrid_tabular_resnet_catboost",
+  "trained_at_utc": "2026-11-24T15:31:35.848924+00:00",
+  "classes": [
+    "Uninjured",
+    "Minor",
+    "Serious",
+    "Fatal"
+  ],
+  "features": [
+    "region",
+    "urbanicity",
+    "day_of_week",
+    "light",
+    "weather",
+    "surface",
+    "alignment",
+    "junction",
+    "trafficway",
+    "road_user",
+    "counterpart",
+    "collision_type",
+    "impact_point",
+    "rollover",
+    "vehicles_involved",
+    "person_role",
+    "age_group",
+    "sex",
+    "protection",
+    "airbag",
+    "ejection",
+    "hour",
+    "speed_limit",
+    "vehicle_age"
+  ],
+  "categorical_features": [
+    "region",
+    "urbanicity",
+    "day_of_week",
+    "light",
+    "weather",
+    "surface",
+    "alignment",
+    "junction",
+    "trafficway",
+    "road_user",
+    "counterpart",
+    "collision_type",
+    "impact_point",
+    "rollover",
+    "vehicles_involved",
+    "person_role",
+    "age_group",
+    "sex",
+    "protection",
+    "airbag",
+    "ejection"
+  ],
+  "numeric_features": [
+    "hour",
+    "speed_limit",
+    "vehicle_age"
+  ],
+  "feature_options": {
+    "region": [
+      "northeast",
+      "midwest",
+      "south",
+      "west"
+    ],
+    "urbanicity": [
+      "urban",
+      "rural"
+    ],
+    "day_of_week": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "unknown"
+    ],
+    "light": [
+      "daylight",
+      "dawn_dusk",
+      "dark_lit",
+      "dark_unlit",
+      "unknown"
+    ],
+    "weather": [
+      "clear",
+      "cloudy",
+      "rain",
+      "snow_sleet",
+      "fog",
+      "other",
+      "unknown"
+    ],
+    "surface": [
+      "dry",
+      "wet",
+      "snow_ice",
+      "other",
+      "unknown"
+    ],
+    "alignment": [
+      "straight",
+      "curve",
+      "unknown"
+    ],
+    "junction": [
+      "non_junction",
+      "intersection",
+      "driveway",
+      "interchange",
+      "other",
+      "unknown"
+    ],
+    "trafficway": [
+      "undivided",
+      "divided",
+      "one_way",
+      "ramp",
+      "unknown"
+    ],
+    "road_user": [
+      "car",
+      "suv",
+      "van",
+      "pickup",
+      "large_truck",
+      "bus",
+      "motorcycle",
+      "pedestrian",
+      "cyclist",
+      "other"
+    ],
+    "counterpart": [
+      "none",
+      "car",
+      "light_truck",
+      "heavy",
+      "motorcycle",
+      "other"
+    ],
+    "collision_type": [
+      "rear_end",
+      "head_on",
+      "angle",
+      "sideswipe",
+      "other_vehicle",
+      "fixed_object",
+      "rollover",
+      "pedestrian_cyclist",
+      "parked_vehicle",
+      "other",
+      "unknown"
+    ],
+    "impact_point": [
+      "front",
+      "left",
+      "right",
+      "rear",
+      "top_under",
+      "non_collision",
+      "unknown"
+    ],
+    "rollover": [
+      "no",
+      "yes",
+      "unknown"
+    ],
+    "vehicles_involved": [
+      "1",
+      "2",
+      "3_plus"
+    ],
+    "person_role": [
+      "driver",
+      "front_passenger",
+      "rear_passenger",
+      "other_occupant",
+      "non_motorist"
+    ],
+    "age_group": [
+      "0_14",
+      "15_24",
+      "25_44",
+      "45_64",
+      "65_74",
+      "75_plus",
+      "unknown"
+    ],
+    "sex": [
+      "male",
+      "female",
+      "unknown"
+    ],
+    "protection": [
+      "belt",
+      "child_seat",
+      "none",
+      "helmet",
+      "no_helmet",
+      "not_applicable",
+      "unknown"
+    ],
+    "airbag": [
+      "deployed",
+      "not_deployed",
+      "not_applicable",
+      "unknown"
+    ],
+    "ejection": [
+      "not_ejected",
+      "ejected",
+      "not_applicable",
+      "unknown"
+    ]
+  },
+  "numeric_bounds": {
+    "hour": [
+      0,
+      23
+    ],
+    "speed_limit": [
+      5,
+      85
+    ],
+    "vehicle_age": [
+      0,
+      40
+    ]
+  },
+  "feature_groups": {
+    "road_time": [
+      "region",
+      "urbanicity",
+      "hour",
+      "day_of_week",
+      "light",
+      "weather",
+      "surface",
+      "speed_limit",
+      "alignment",
+      "junction",
+      "trafficway"
+    ],
+    "vehicle_crash": [
+      "road_user",
+      "counterpart",
+      "collision_type",
+      "impact_point",
+      "rollover",
+      "vehicles_involved",
+      "vehicle_age"
+    ],
+    "person_protection": [
+      "person_role",
+      "age_group",
+      "sex",
+      "protection",
+      "airbag",
+      "ejection"
+    ]
+  },
+  "target": {
+    "unit": "person involved in a police-reported crash",
+    "source_field": "INJ_SEV (KABCO)",
+    "classes": {
+      "Uninjured": "O - no apparent injury",
+      "Minor": "C possible + B suspected minor",
+      "Serious": "A - suspected serious injury",
+      "Fatal": "K - fatal injury"
+    },
+    "dropped": "5 injured/severity unknown, 6 died prior to crash, 9 unknown"
+  },
+  "dataset": {
+    "name": "NHTSA Crash Report Sampling System (CRSS)",
+    "years": "2019-2024",
+    "join": "accident + vehicle + person on CASENUM (non-motorists use the striking vehicle)",
+    "rows": {
+      "train": 513363,
+      "valid_a": 56869,
+      "valid_b": 60671,
+      "test": 121431
+    },
+    "splits": {
+      "train": "2019-2022",
+      "valid_a": "2023 January-June (early stopping, blend weight)",
+      "valid_b": "2023 July-December (temperature, decision thresholds, importances)",
+      "test": "2024 (scored once, after freezing)"
+    }
+  },
+  "excluded_fields": {
+    "INJ_SEV / INJSEV_IM": "target (and its imputation)",
+    "MAX_SEV / MAX_VSEV / NUM_INJ / NUM_INJV": "aggregates of injury outcomes in the crash or vehicle",
+    "HOSPITAL": "transport to hospital happens because of the injury",
+    "STRATUM / PSU / PSUSTRAT / WEIGHT": "CRSS sampling strata are defined by crash severity",
+    "*_IM imputed fields": "NHTSA imputation models condition on crash severity",
+    "M_HARM": "most harmful event is chosen by the severity it caused",
+    "TOWED / DEFORMED": "post-crash vehicle disposition and damage assessment",
+    "ALC_RES / ALC_STATUS / ATST_TYP / DRUGS / DRINKING": "testing is ordered more often after severe crashes",
+    "SPEEDREL / DR_SF* / VEH_SC*": "police judgements recorded with investigation depth that rises with severity"
+  },
+  "architecture": {
+    "network": {
+      "type": "Tabular ResNet with entity embeddings",
+      "cardinalities": [
+        4,
+        2,
+        8,
+        5,
+        7,
+        5,
+        3,
+        6,
+        5,
+        10,
+        6,
+        11,
+        7,
+        3,
+        3,
+        5,
+        7,
+        3,
+        7,
+        4,
+        4
+      ],
+      "numeric_width": 6,
+      "n_classes": 4,
+      "d_model": 192,
+      "n_blocks": 4,
+      "hidden_factor": 2,
+      "dropout": 0.15,
+      "embedding_dropout": 0.05,
+      "parameters": 615049,
+      "optimizer": "AdamW",
+      "learning_rate": 0.002,
+      "weight_decay": 0.0001,
+      "scheduler": "CosineAnnealingLR",
+      "batch_size": 1024,
+      "epochs_trained": 13,
+      "best_epoch": 8,
+      "device": "mps",
+      "torch": "2.15.0",
+      "numeric_transform": "quantile-normal + missing indicator"
+    },
+    "trees": {
+      "type": "CatBoost gradient-boosted trees",
+      "depth": 8,
+      "learning_rate": 0.08,
+      "iterations": 517,
+      "one_hot_max_size": 16,
+      "importance": {
+        "region": 4.286355725309424,
+        "urbanicity": 1.4793041028473013,
+        "day_of_week": 1.609717817395391,
+        "light": 2.065841240105761,
+        "weather": 1.6058505912850503,
+        "surface": 1.5357724824086758,
+        "alignment": 1.0409599793026074,
+        "junction": 2.805012177336191,
+        "trafficway": 2.717574140949233,
+        "road_user": 4.079174853230882,
+        "counterpart": 3.6526715965694727,
+        "collision_type": 11.042279675006396,
+        "impact_point": 6.138725028886055,
+        "rollover": 1.8311497589285641,
+        "vehicles_involved": 2.9125924452557244,
+        "person_role": 2.60986218894788,
+        "age_group": 4.963253527866141,
+        "sex": 1.9875562348192273,
+        "protection": 4.83334877257294,
+        "airbag": 10.895234054531388,
+        "ejection": 11.944714128150894,
+        "hour": 3.1966588934769993,
+        "speed_limit": 6.042787837322424,
+        "vehicle_age": 4.723602747495361
+      }
+    },
+    "ensemble": {
+      "method": "weighted geometric blend of class probabilities + temperature scaling",
+      "network_weight": 0.35,
+      "trees_weight": 0.65,
+      "temperature": 0.9660655759928383
+    },
+    "training_seconds": {
+      "network": 101,
+      "trees": 98
+    }
+  },
+  "decision_policy": {
+    "type": "selective_injury_triage",
+    "low": 0.2,
+    "high": 0.83,
+    "target_accuracy": 0.92,
+    "severe_alert_threshold": 0.24,
+    "severe_accuracy_threshold": 0.49,
+    "tuned_on": "2023 July-December",
+    "description": "Decide 'injured' when P(injury) >= high, 'uninjured' when <= low, otherwise abstain; raise a severe alert when P(serious or fatal) >= severe_alert_threshold."
+  },
+  "class_prior": {
+    "Uninjured": 0.6867168066261106,
+    "Minor": 0.24888821360323982,
+    "Serious": 0.054156610429656984,
+    "Fatal": 0.01023836934099263
+  },
+  "reference_inputs": {
+    "global": {
+      "region": "south",
+      "urbanicity": "urban",
+      "day_of_week": "6",
+      "light": "daylight",
+      "weather": "clear",
+      "surface": "dry",
+      "alignment": "straight",
+      "junction": "intersection",
+      "trafficway": "undivided",
+      "road_user": "car",
+      "counterpart": "car",
+      "collision_type": "angle",
+      "impact_point": "front",
+      "rollover": "no",
+      "vehicles_involved": "2",
+      "person_role": "driver",
+      "age_group": "25_44",
+      "sex": "male",
+      "protection": "belt",
+      "airbag": "not_deployed",
+      "ejection": "not_ejected",
+      "hour": 17.0,
+      "speed_limit": 45.0,
+      "vehicle_age": 4.0
+    },
+    "by_road_user": {
+      "bus": {
+        "region": "south",
+        "urbanicity": "urban",
+        "day_of_week": "3",
+        "light": "daylight",
+        "weather": "clear",
+        "surface": "dry",
+        "alignment": "straight",
+        "junction": "intersection",
+        "trafficway": "undivided",
+        "road_user": "bus",
+        "counterpart": "car",
+        "collision_type": "rear_end",
+        "impact_point": "rear",
+        "rollover": "no",
+        "vehicles_involved": "2",
+        "person_role": "driver",
+        "age_group": "45_64",
+        "sex": "male",
+        "protection": "belt",
+        "airbag": "not_deployed",
+        "ejection": "not_ejected",
+        "hour": 15.0,
+        "speed_limit": 35.0,
+        "vehicle_age": 3.0
+      },
+      "car": {
+        "region": "south",
+        "urbanicity": "urban",
+        "day_of_week": "6",
+        "light": "daylight",
+        "weather": "clear",
+        "surface": "dry",
+        "alignment": "straight",
+        "junction": "intersection",
+        "trafficway": "undivided",
+        "road_user": "car",
+        "counterpart": "car",
+        "collision_type": "angle",
+        "impact_point": "front",
+        "rollover": "no",
+        "vehicles_involved": "2",
+        "person_role": "driver",
+        "age_group": "25_44",
+        "sex": "male",
+        "protection": "belt",
+        "airbag": "not_deployed",
+        "ejection": "not_ejected",
+        "hour": 17.0,
+        "speed_limit": 45.0,
+        "vehicle_age": 4.0
+      },
+      "cyclist": {
+        "region": "south",
+        "urbanicity": "urban",
+        "day_of_week": "2",
+        "light": "daylight",
+        "weather": "clear",
+        "surface": "dry",
+        "alignment": "straight",
+        "junction": "intersection",
+        "trafficway": "undivided",
+        "road_user": "cyclist",
+        "counterpart": "car",
+        "collision_type": "pedestrian_cyclist",
+        "impact_point": "front",
+        "rollover": "no",
+        "vehicles_involved": "1",
+        "person_role": "non_motorist",
+        "age_group": "25_44",
+        "sex": "male",
+        "protection": "not_applicable",
+        "airbag": "not_applicable",
+        "ejection": "not_applicable",
+        "hour": 17.0,
+        "speed_limit": 25.0,
+        "vehicle_age": 1.0
+      },
+      "large_truck": {
+        "region": "south",
+        "urbanicity": "urban",
+        "day_of_week": "3",
+        "light": "daylight",
+        "weather": "clear",
+        "surface": "dry",
+        "alignment": "straight",
+        "junction": "non_junction",
+        "trafficway": "divided",
+        "road_user": "large_truck",
+        "counterpart": "car",
+        "collision_type": "rear_end",
+        "impact_point": "rear",
+        "rollover": "no",
+        "vehicles_involved": "2",
+        "person_role": "driver",
+        "age_group": "25_44",
+        "sex": "male",
+        "protection": "belt",
+        "airbag": "not_deployed",
+        "ejection": "not_ejected",
+        "hour": 15.0,
+        "speed_limit": 55.0,
+        "vehicle_age": 0.0
+      },
+      "motorcycle": {
+        "region": "south",
+        "urbanicity": "urban",
+        "day_of_week": "7",
+        "light": "daylight",
+        "weather": "clear",
+        "surface": "dry",
+        "alignment": "straight",
+        "junction": "intersection",
+        "trafficway": "undivided",
+        "road_user": "motorcycle",
+        "counterpart": "none",
+        "collision_type": "rollover",
+        "impact_point": "non_collision",
+        "rollover": "no",
+        "vehicles_involved": "1",
+        "person_role": "driver",
+        "age_group": "25_44",
+        "sex": "male",
+        "protection": "helmet",
+        "airbag": "not_deployed",
+        "ejection": "not_applicable",
+        "hour": 15.0,
+        "speed_limit": 45.0,
+        "vehicle_age": 1.0
+      },
+      "other": {
+        "region": "south",
+        "urbanicity": "urban",
+        "day_of_week": "4",
+        "light": "daylight",
+        "weather": "clear",
+        "surface": "dry",
+        "alignment": "unknown",
+        "junction": "non_junction",
+        "trafficway": "unknown",
+        "road_user": "other",
+        "counterpart": "other",
+        "collision_type": "parked_vehicle",
+        "impact_point": "unknown",
+        "rollover": "no",
+        "vehicles_involved": "2",
+        "person_role": "driver",
+        "age_group": "unknown",
+        "sex": "unknown",
+        "protection": "unknown",
+        "airbag": "unknown",
+        "ejection": "not_ejected",
+        "hour": 15.0,
+        "speed_limit": 25.0,
+        "vehicle_age": 3.0
+      },
+      "pedestrian": {
+        "region": "south",
+        "urbanicity": "urban",
+        "day_of_week": "5",
+        "light": "daylight",
+        "weather": "clear",
+        "surface": "dry",
+        "alignment": "straight",
+        "junction": "intersection",
+        "trafficway": "undivided",
+        "road_user": "pedestrian",
+        "counterpart": "car",
+        "collision_type": "pedestrian_cyclist",
+        "impact_point": "front",
+        "rollover": "no",
+        "vehicles_involved": "1",
+        "person_role": "non_motorist",
+        "age_group": "25_44",
+        "sex": "male",
+        "protection": "not_applicable",
+        "airbag": "not_applicable",
+        "ejection": "not_applicable",
+        "hour": 18.0,
+        "speed_limit": 25.0,
+        "vehicle_age": 2.0
+      },
+      "pickup": {
+        "region": "south",
+        "urbanicity": "urban",
+        "day_of_week": "6",
+        "light": "daylight",
+        "weather": "clear",
+        "surface": "dry",
+        "alignment": "straight",
+        "junction": "intersection",
+        "trafficway": "undivided",
+        "road_user": "pickup",
+        "counterpart": "car",
+        "collision_type": "angle",
+        "impact_point": "front",
+        "rollover": "no",
+        "vehicles_involved": "2",
+        "person_role": "driver",
+        "age_group": "25_44",
+        "sex": "male",
+        "protection": "belt",
+        "airbag": "not_deployed",
+        "ejection": "not_ejected",
+        "hour": 16.0,
+        "speed_limit": 45.0,
+        "vehicle_age": 1.0
+      },
+      "suv": {
+        "region": "south",
+        "urbanicity": "urban",
+        "day_of_week": "6",
+        "light": "daylight",
+        "weather": "clear",
+        "surface": "dry",
+        "alignment": "straight",
+        "junction": "intersection",
+        "trafficway": "undivided",
+        "road_user": "suv",
+        "counterpart": "car",
+        "collision_type": "rear_end",
+        "impact_point": "rear",
+        "rollover": "no",
+        "vehicles_involved": "2",
+        "person_role": "driver",
+        "age_group": "25_44",
+        "sex": "female",
+        "protection": "belt",
+        "airbag": "not_deployed",
+        "ejection": "not_ejected",
+        "hour": 17.0,
+        "speed_limit": 45.0,
+        "vehicle_age": 1.0
+      },
+      "van": {
+        "region": "south",
+        "urbanicity": "urban",
+        "day_of_week": "6",
+        "light": "daylight",
+        "weather": "clear",
+        "surface": "dry",
+        "alignment": "straight",
+        "junction": "intersection",
+        "trafficway": "undivided",
+        "road_user": "van",
+        "counterpart": "car",
+        "collision_type": "angle",
+        "impact_point": "front",
+        "rollover": "no",
+        "vehicles_involved": "2",
+        "person_role": "driver",
+        "age_group": "25_44",
+        "sex": "male",
+        "protection": "belt",
+        "airbag": "not_deployed",
+        "ejection": "not_ejected",
+        "hour": 15.0,
+        "speed_limit": 45.0,
+        "vehicle_age": 3.0
+      }
+    }
+  },
+  "default_scenario": {
+    "region": "south",
+    "urbanicity": "urban",
+    "day_of_week": "4",
+    "light": "daylight",
+    "weather": "clear",
+    "surface": "dry",
+    "alignment": "straight",
+    "junction": "intersection",
+    "trafficway": "undivided",
+    "road_user": "car",
+    "counterpart": "car",
+    "collision_type": "angle",
+    "impact_point": "front",
+    "rollover": "no",
+    "vehicles_involved": "2",
+    "person_role": "driver",
+    "age_group": "25_44",
+    "sex": "male",
+    "protection": "belt",
+    "airbag": "not_deployed",
+    "ejection": "not_ejected",
+    "hour": 17,
+    "speed_limit": 35,
+    "vehicle_age": 8
+  },
+  "explain_groups": {
+    "road_user": [
+      "road_user",
+      "person_role",
+      "protection",
+      "airbag",
+      "ejection"
+    ],
+    "protection": [
+      "protection"
+    ],
+    "airbag": [
+      "airbag"
+    ],
+    "ejection": [
+      "ejection"
+    ],
+    "rollover": [
+      "rollover"
+    ],
+    "collision": [
+      "collision_type",
+      "impact_point",
+      "counterpart",
+      "vehicles_involved"
+    ],
+    "speed": [
+      "speed_limit"
+    ],
+    "time": [
+      "hour",
+      "day_of_week"
+    ],
+    "light": [
+      "light"
+    ],
+    "weather": [
+      "weather",
+      "surface"
+    ],
+    "road": [
+      "alignment",
+      "trafficway",
+      "junction"
+    ],
+    "area": [
+      "region",
+      "urbanicity"
+    ],
+    "person": [
+      "age_group",
+      "sex"
+    ],
+    "vehicle_age": [
+      "vehicle_age"
+    ]
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "macOS-27.0.1-arm64-arm-64bit"
+  },
+  "files": {
+    "preprocessor.json": "bb82e0377105852ecb21bf3e6ece9e8498f8490ac26b93c9035e43730fc6f6b4",
+    "network_config.json": "6047094630c8cac1960f9fdd2641759d04e450cd7a9ee538e706fce6734fe4ce",
+    "network.pt": "2f53130438df1ac8288cb72aa8569b6aaabc550554472b1974ccb0a8d7b98446",
+    "trees.cbm": "1505af19c457093aa197c0770a1203dd532e66b716f570d433104e58986bde89",
+    "probability_calibration.json": "a576d69225177b5ec80aff840df2ba4201c594ffe97e83301e4ce125ac6f42d4"
+  }
+}

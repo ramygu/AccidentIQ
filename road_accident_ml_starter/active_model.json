@@ -1,0 +1,6 @@
+{
+  "brand": "CRSS Hybrid",
+  "version": "2.0",
+  "model_directory": "experiments/crss_hybrid_v2",
+  "reason": "CRSS Hybrid 2.0: PyTorch Tabular ResNet + CatBoost hybrid trained on NHTSA CRSS 2019-2022, calibrated on 2023, verified once on 2024. Selective injury triage accuracy 92.6% at 56.4% coverage; severe-vs-minor accuracy 94.1% (ROC-AUC 0.904)."
+}

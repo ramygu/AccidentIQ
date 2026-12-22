@@ -1,0 +1,568 @@
+{
+  "model": "CRSS Hybrid 1.0",
+  "test_year": 2024,
+  "rows": 121431,
+  "scored_at_utc": "2026-11-24T15:31:38.239642+00:00",
+  "frozen_files": {
+    "model_metadata.json": "ada0cc4d56da24dab7f43638a92bf2eb5b803bc7fa06ad0a8a08b1c7f04b2532",
+    "preprocessor.json": "bb82e0377105852ecb21bf3e6ece9e8498f8490ac26b93c9035e43730fc6f6b4",
+    "network_config.json": "6047094630c8cac1960f9fdd2641759d04e450cd7a9ee538e706fce6734fe4ce",
+    "network.pt": "2f53130438df1ac8288cb72aa8569b6aaabc550554472b1974ccb0a8d7b98446",
+    "trees.cbm": "1505af19c457093aa197c0770a1203dd532e66b716f570d433104e58986bde89",
+    "probability_calibration.json": "a576d69225177b5ec80aff840df2ba4201c594ffe97e83301e4ce125ac6f42d4"
+  },
+  "gates": {
+    "checks": {
+      "selective_triage_accuracy": {
+        "value": 0.9157387781384991,
+        "minimum": 0.9,
+        "passed": true
+      },
+      "selective_triage_coverage": {
+        "value": 0.6138630168573099,
+        "minimum": 0.5,
+        "passed": true
+      },
+      "selective_triage_balanced_accuracy": {
+        "value": 0.8313407345901429,
+        "minimum": 0.8,
+        "passed": true
+      },
+      "severe_binary_accuracy": {
+        "value": 0.9412011759764805,
+        "minimum": 0.9,
+        "passed": true
+      },
+      "severe_binary_roc_auc": {
+        "value": 0.9034746423318821,
+        "minimum": 0.85,
+        "passed": true
+      },
+      "beats_majority_on_decided_cases": {
+        "value": 0.14771538193233347,
+        "minimum": 0.05,
+        "passed": true
+      },
+      "beats_prior_log_loss": {
+        "value": 0.25349359715576036,
+        "minimum": 0.0,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  "selective_triage": {
+    "low": 0.2,
+    "high": 0.83,
+    "rows": 121431,
+    "decided_rows": 74542,
+    "coverage": 0.6138630168573099,
+    "accuracy_decided": 0.9157387781384991,
+    "majority_baseline_decided": 0.7680233962061657,
+    "injured_share_decided": 0.23197660379383434,
+    "balanced_accuracy_decided": 0.8313407345901429,
+    "precision_injured": 0.9477836518910127,
+    "recall_injured": 0.6738954429794124,
+    "f1_injured": 0.787710818940751,
+    "macro_f1_decided": 0.8675744149684215,
+    "precision_uninjured": 0.9094092888010668,
+    "recall_uninjured": 0.9887860262008734,
+    "injured_share_abstained": 0.4323615346883064,
+    "confusion_matrix_decided": [
+      [
+        56608.0,
+        642.0
+      ],
+      [
+        5639.0,
+        11653.0
+      ]
+    ],
+    "confusion_matrix_order": [
+      "uninjured",
+      "injured"
+    ],
+    "roc_auc_all": 0.8668424694360966,
+    "pr_auc_all": 0.7889277820263338
+  },
+  "selective_triage_survey_weighted": {
+    "low": 0.2,
+    "high": 0.83,
+    "rows": 121431,
+    "decided_rows": 74542,
+    "coverage": 0.6311269724856184,
+    "accuracy_decided": 0.9370049485199674,
+    "majority_baseline_decided": 0.8997665847903075,
+    "injured_share_decided": 0.10023341520969256,
+    "balanced_accuracy_decided": 0.7258270569554047,
+    "precision_injured": 0.8365888590134293,
+    "recall_injured": 0.4617005646482439,
+    "f1_injured": 0.5950191714503035,
+    "macro_f1_decided": 0.7804326588913459,
+    "precision_uninjured": 0.942884960253925,
+    "recall_uninjured": 0.9899535492625753,
+    "injured_share_abstained": 0.4323615346883064,
+    "confusion_matrix_decided": [
+      [
+        7819208.850773345,
+        79352.507583256
+      ],
+      [
+        473646.778897089,
+        406247.84441339644
+      ]
+    ],
+    "confusion_matrix_order": [
+      "uninjured",
+      "injured"
+    ],
+    "roc_auc_all": 0.8258572116851163,
+    "pr_auc_all": 0.5674189010741755
+  },
+  "severe_binary_accuracy_threshold": {
+    "threshold": 0.49,
+    "rows": 121431,
+    "prevalence": 0.06520575470843525,
+    "accuracy": 0.9412011759764805,
+    "majority_baseline_accuracy": 0.9347942452915647,
+    "precision": 0.6710642040457344,
+    "recall": 0.1927254357160899,
+    "f1": 0.29945054945054944,
+    "specificity": 0.9934104463805907,
+    "balanced_accuracy": 0.5930679410483404,
+    "macro_f1": 0.6343816550063596,
+    "roc_auc": 0.9034746423318821,
+    "pr_auc": 0.46967382149868614,
+    "brier": 0.045005374674953726,
+    "ece": 0.003505513321337283,
+    "confusion_matrix": [
+      [
+        112765.0,
+        748.0
+      ],
+      [
+        6392.0,
+        1526.0
+      ]
+    ],
+    "confusion_matrix_order": [
+      "negative",
+      "positive"
+    ]
+  },
+  "severe_binary_f1_threshold": {
+    "threshold": 0.24,
+    "rows": 121431,
+    "prevalence": 0.06520575470843525,
+    "accuracy": 0.9256697218996797,
+    "majority_baseline_accuracy": 0.9347942452915647,
+    "precision": 0.43891951488423375,
+    "recall": 0.5027784794139935,
+    "f1": 0.46868377678361195,
+    "specificity": 0.9551681305224953,
+    "balanced_accuracy": 0.7289733049682443,
+    "macro_f1": 0.7143617224585865,
+    "roc_auc": 0.9034746423318821,
+    "pr_auc": 0.46967382149868614,
+    "brier": 0.045005374674953726,
+    "ece": 0.003505513321337283,
+    "confusion_matrix": [
+      [
+        108424.0,
+        5089.0
+      ],
+      [
+        3937.0,
+        3981.0
+      ]
+    ],
+    "confusion_matrix_order": [
+      "negative",
+      "positive"
+    ]
+  },
+  "severe_binary_survey_weighted": {
+    "threshold": 0.49,
+    "rows": 121431,
+    "prevalence": 0.01527061869133157,
+    "accuracy": 0.9835799002594547,
+    "majority_baseline_accuracy": 0.9847293813086684,
+    "precision": 0.42318543804954445,
+    "recall": 0.20734919038329583,
+    "f1": 0.27832621399292296,
+    "specificity": 0.9956172410883306,
+    "balanced_accuracy": 0.6014832157358131,
+    "macro_f1": 0.6350108442582933,
+    "roc_auc": 0.931542103523781,
+    "pr_auc": 0.2953643099854216,
+    "brier": 0.014638156534117298,
+    "ece": null,
+    "confusion_matrix": [
+      [
+        13636744.373608846,
+        60029.65845012907
+      ],
+      [
+        168360.3946944504,
+        44041.3245138641
+      ]
+    ],
+    "confusion_matrix_order": [
+      "negative",
+      "positive"
+    ]
+  },
+  "injury_binary_all_cases": {
+    "threshold": 0.5,
+    "rows": 121431,
+    "prevalence": 0.3093526364766822,
+    "accuracy": 0.8210012270342828,
+    "majority_baseline_accuracy": 0.6906473635233178,
+    "precision": 0.7699812382739212,
+    "recall": 0.600878477306003,
+    "f1": 0.675,
+    "specificity": 0.9195979300312404,
+    "balanced_accuracy": 0.7602382036686217,
+    "macro_f1": 0.7757436840131378,
+    "roc_auc": 0.8668424694360966,
+    "pr_auc": 0.7889277820263338,
+    "brier": 0.1275902446232441,
+    "ece": 0.006797235319233137,
+    "confusion_matrix": [
+      [
+        77123.0,
+        6743.0
+      ],
+      [
+        14993.0,
+        22572.0
+      ]
+    ],
+    "confusion_matrix_order": [
+      "negative",
+      "positive"
+    ]
+  },
+  "fatal_binary": {
+    "roc_auc": 0.9579006719142729,
+    "pr_auc": 0.2874026084504626,
+    "prevalence": 0.009840979650995216
+  },
+  "multiclass": {
+    "rows": 121431,
+    "accuracy": 0.7728586604738493,
+    "majority_baseline_accuracy": 0.6906473635233178,
+    "balanced_accuracy": 0.42135453082430896,
+    "macro_f1": 0.45539169070478064,
+    "log_loss": 0.5521466328382434,
+    "brier": 0.3185226249899998,
+    "top_label_ece": 0.00760231149047641,
+    "per_class": {
+      "Uninjured": {
+        "precision": 0.8270973322503402,
+        "recall": 0.9349199914148761,
+        "f1-score": 0.8777096801276131,
+        "support": 83866.0,
+        "roc_auc_ovr": 0.8668424694360964,
+        "pr_auc_ovr": 0.9280101266240317,
+        "ece": 0.006797235319233142
+      },
+      "Minor": {
+        "precision": 0.5887914941968996,
+        "recall": 0.4893918440314366,
+        "f1-score": 0.5345097533570337,
+        "support": 29647.0,
+        "roc_auc_ovr": 0.8106098775389363,
+        "pr_auc_ovr": 0.5961554388649513,
+        "ece": 0.008886499169982732
+      },
+      "Serious": {
+        "precision": 0.46286065070595456,
+        "recall": 0.1121523129555258,
+        "f1-score": 0.18055555555555555,
+        "support": 6723.0,
+        "roc_auc_ovr": 0.8865118381074418,
+        "pr_auc_ovr": 0.3221610038499185,
+        "ece": 0.0033415749024230533
+      },
+      "Fatal": {
+        "precision": 0.4930747922437673,
+        "recall": 0.1489539748953975,
+        "f1-score": 0.22879177377892032,
+        "support": 1195.0,
+        "roc_auc_ovr": 0.9579006719142729,
+        "pr_auc_ovr": 0.2874026084504626,
+        "ece": 0.000697027058099697
+      }
+    },
+    "confusion_matrix": [
+      [
+        78408.0,
+        5295.0,
+        153.0,
+        10.0
+      ],
+      [
+        14644.0,
+        14509.0,
+        442.0,
+        52.0
+      ],
+      [
+        1621.0,
+        4227.0,
+        754.0,
+        121.0
+      ],
+      [
+        126.0,
+        611.0,
+        280.0,
+        178.0
+      ]
+    ],
+    "confusion_matrix_order": [
+      "Uninjured",
+      "Minor",
+      "Serious",
+      "Fatal"
+    ],
+    "reliability": {
+      "Uninjured": [
+        {
+          "predicted": 0.044483818006752565,
+          "observed": 0.050811166927447915,
+          "count": 12143
+        },
+        {
+          "predicted": 0.2940078782293746,
+          "observed": 0.3117845672403854,
+          "count": 12143
+        },
+        {
+          "predicted": 0.5195501720766939,
+          "observed": 0.52832674571805,
+          "count": 12144
+        },
+        {
+          "predicted": 0.6917998268777811,
+          "observed": 0.6820128479657388,
+          "count": 12142
+        },
+        {
+          "predicted": 0.7764988080806889,
+          "observed": 0.7720497405912872,
+          "count": 12143
+        },
+        {
+          "predicted": 0.8323051100391241,
+          "observed": 0.8272397891963109,
+          "count": 12144
+        },
+        {
+          "predicted": 0.8805600357476271,
+          "observed": 0.8734145939713391,
+          "count": 12142
+        },
+        {
+          "predicted": 0.9217821344891897,
+          "observed": 0.9213538664251009,
+          "count": 12143
+        },
+        {
+          "predicted": 0.9513540845136368,
+          "observed": 0.9534711356336985,
+          "count": 12143
+        },
+        {
+          "predicted": 0.9804891992741167,
+          "observed": 0.9860013175230566,
+          "count": 12144
+        }
+      ],
+      "Minor": [
+        {
+          "predicted": 0.018196408257287237,
+          "observed": 0.013258667545087704,
+          "count": 12143
+        },
+        {
+          "predicted": 0.04548604916410957,
+          "observed": 0.04389360125174998,
+          "count": 12143
+        },
+        {
+          "predicted": 0.07250425831767272,
+          "observed": 0.07213438735177866,
+          "count": 12144
+        },
+        {
+          "predicted": 0.11017808981518505,
+          "observed": 0.11579640915829352,
+          "count": 12142
+        },
+        {
+          "predicted": 0.15426563690830356,
+          "observed": 0.1581157868730956,
+          "count": 12143
+        },
+        {
+          "predicted": 0.20286120682036332,
+          "observed": 0.20471014492753623,
+          "count": 12144
+        },
+        {
+          "predicted": 0.27007289667209194,
+          "observed": 0.27851437041917154,
+          "count": 12143
+        },
+        {
+          "predicted": 0.3758893977544349,
+          "observed": 0.36377861966727065,
+          "count": 12142
+        },
+        {
+          "predicted": 0.5070249979866628,
+          "observed": 0.4876883801367043,
+          "count": 12143
+        },
+        {
+          "predicted": 0.7316507702658972,
+          "observed": 0.7035573122529645,
+          "count": 12144
+        }
+      ],
+      "Serious": [
+        {
+          "predicted": 0.0009266648792501787,
+          "observed": 0.0005764638063081611,
+          "count": 12143
+        },
+        {
+          "predicted": 0.002187934514933522,
+          "observed": 0.0013176315572757968,
+          "count": 12143
+        },
+        {
+          "predicted": 0.0036413517869431514,
+          "observed": 0.0032940788931894917,
+          "count": 12143
+        },
+        {
+          "predicted": 0.005503798245127763,
+          "observed": 0.005023470312113975,
+          "count": 12143
+        },
+        {
+          "predicted": 0.00809987973382737,
+          "observed": 0.00823519723297373,
+          "count": 12143
+        },
+        {
+          "predicted": 0.012907778701072698,
+          "observed": 0.01358695652173913,
+          "count": 12144
+        },
+        {
+          "predicted": 0.026371532447490586,
+          "observed": 0.029646710038705427,
+          "count": 12143
+        },
+        {
+          "predicted": 0.058323711649755826,
+          "observed": 0.06415746993905452,
+          "count": 12142
+        },
+        {
+          "predicted": 0.11837451709701542,
+          "observed": 0.1271514452771144,
+          "count": 12143
+        },
+        {
+          "predicted": 0.2865809259747719,
+          "observed": 0.3006422924901186,
+          "count": 12144
+        }
+      ],
+      "Fatal": [
+        {
+          "predicted": 2.9943030724264927e-05,
+          "observed": 0.0,
+          "count": 12143
+        },
+        {
+          "predicted": 6.392844950225291e-05,
+          "observed": 8.23519723297373e-05,
+          "count": 12143
+        },
+        {
+          "predicted": 0.00010671798719242254,
+          "observed": 0.0,
+          "count": 12143
+        },
+        {
+          "predicted": 0.00016881131321826184,
+          "observed": 0.00024705591698921187,
+          "count": 12143
+        },
+        {
+          "predicted": 0.0002712489744558927,
+          "observed": 8.23519723297373e-05,
+          "count": 12143
+        },
+        {
+          "predicted": 0.0004788805646392465,
+          "observed": 0.0005764163372859025,
+          "count": 12144
+        },
+        {
+          "predicted": 0.0010023414121106584,
+          "observed": 0.0007411677509676357,
+          "count": 12143
+        },
+        {
+          "predicted": 0.0025608984243283874,
+          "observed": 0.0021413276231263384,
+          "count": 12142
+        },
+        {
+          "predicted": 0.008687836309640866,
+          "observed": 0.008152845260643993,
+          "count": 12143
+        },
+        {
+          "predicted": 0.08270088425468551,
+          "observed": 0.08638010540184453,
+          "count": 12144
+        }
+      ]
+    },
+    "log_loss_prior_baseline": 0.8056402299940038
+  },
+  "members_on_test": {
+    "network": {
+      "log_loss": 0.5558042981773416,
+      "severe_roc_auc": 0.902101904702208,
+      "injury_roc_auc": 0.8646812863537905,
+      "fatal_roc_auc": 0.9550736724052181
+    },
+    "trees": {
+      "log_loss": 0.5535593279975032,
+      "severe_roc_auc": 0.9023589051972726,
+      "injury_roc_auc": 0.8664508675110123,
+      "fatal_roc_auc": 0.9574509357538263
+    },
+    "hybrid": {
+      "log_loss": 0.5521466328382434,
+      "severe_roc_auc": 0.9034746423318821,
+      "injury_roc_auc": 0.8668424694360966,
+      "fatal_roc_auc": 0.9579006719142729
+    }
+  },
+  "caveats": [
+    "Accuracy on all cases is dominated by the majority class: compare every accuracy with its majority_baseline field and read balanced accuracy, F1 and PR-AUC alongside it.",
+    "The >= 90% triage accuracy holds on decided cases only; the model abstains on the rest (see coverage).",
+    "CRSS oversamples injury crashes; unweighted metrics describe the CRSS sample, *_survey_weighted metrics use CRSS person weights as a national estimate.",
+    "Police-reported KABCO severity and protection use are recorded at the scene and can be noisy."
+  ]
+}

@@ -1,0 +1,29 @@
+AccidentIQ (Road Risk Atlas)
+Copyright (c) 2026 Ramy Mohammed. All rights reserved.
+
+This repository, including its source code, trained model files, interface
+design, app icon, documentation, reports and presentation (the "Work"), is the
+property of Ramy Mohammed, except for the third-party material described below.
+
+1. You may view the Work on GitHub, and use the functions GitHub provides
+   under its Terms of Service, for personal reference and academic evaluation.
+
+2. Without prior written permission from the copyright holder, you may not
+   copy, modify, publish, distribute, sublicense or sell the Work or any part
+   of it, use it in another product or service, or present it as your own.
+
+3. Short quotations and references in academic work are welcome when they
+   credit "Ramy Mohammed, AccidentIQ (2026)" and link to this repository.
+
+4. Third-party data, video clips, images and software libraries are not
+   covered by this notice. They remain under the terms of their own owners;
+   see THIRD_PARTY_NOTICES.md.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+IT IS AN EDUCATIONAL PROJECT AND MUST NOT BE USED FOR MEDICAL, EMERGENCY,
+LEGAL, INSURANCE OR SAFETY-CRITICAL DECISIONS. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE
+WORK OR ITS USE.
+
+For permission requests, contact the copyright holder through
+https://github.com/ramygu

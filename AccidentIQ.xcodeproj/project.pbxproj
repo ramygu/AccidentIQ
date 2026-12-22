@@ -1,0 +1,561 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BB0001010000000000000001 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001010000000000000001 /* AppState.swift */; };
+		BB0001020000000000000001 /* FeatureLabels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001020000000000000001 /* FeatureLabels.swift */; };
+		BB0001030000000000000001 /* Geo.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001030000000000000001 /* Geo.swift */; };
+		BB0001040000000000000001 /* GlobeController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001040000000000000001 /* GlobeController.swift */; };
+		BB0001050000000000000001 /* GlobeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001050000000000000001 /* GlobeScreen.swift */; };
+		BB0001060000000000000001 /* GlobeTextures.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001060000000000000001 /* GlobeTextures.swift */; };
+		BB0001070000000000000001 /* InsightsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001070000000000000001 /* InsightsScreen.swift */; };
+		BB0001080000000000000001 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001080000000000000001 /* Localization.swift */; };
+		BB0001090000000000000001 /* MLEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001090000000000000001 /* MLEngine.swift */; };
+		BB0001100000000000000001 /* ModelScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001100000000000000001 /* ModelScreen.swift */; };
+		BB0001110000000000000001 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001110000000000000001 /* Models.swift */; };
+		BB0001120000000000000001 /* PredictScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001120000000000000001 /* PredictScreen.swift */; };
+		BB0001130000000000000001 /* RoadRiskAtlasApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001130000000000000001 /* RoadRiskAtlasApp.swift */; };
+		BB0001140000000000000001 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001140000000000000001 /* RootView.swift */; };
+		BB0001150000000000000001 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001150000000000000001 /* Theme.swift */; };
+		BB0001220000000000000001 /* GlobeOverlays.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001220000000000000001 /* GlobeOverlays.swift */; };
+		BB0001230000000000000001 /* YearTimeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001230000000000000001 /* YearTimeline.swift */; };
+		BB0001240000000000000001 /* RankingPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001240000000000000001 /* RankingPanel.swift */; };
+		BB0001250000000000000001 /* CountryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001250000000000000001 /* CountryCard.swift */; };
+		BB0001260000000000000001 /* Sidebar.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001260000000000000001 /* Sidebar.swift */; };
+		BB0001270000000000000001 /* CompareModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001270000000000000001 /* CompareModel.swift */; };
+		BB0001280000000000000001 /* CompareScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001280000000000000001 /* CompareScreen.swift */; };
+		BB0001290000000000000001 /* CompareHeadToHead.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001290000000000000001 /* CompareHeadToHead.swift */; };
+		BB00012A0000000000000001 /* CompareTrendCharts.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00012A0000000000000001 /* CompareTrendCharts.swift */; };
+		BB00012C0000000000000001 /* CompareCountryPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00012C0000000000000001 /* CompareCountryPicker.swift */; };
+		BB00012D0000000000000001 /* CompareTapeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00012D0000000000000001 /* CompareTapeCard.swift */; };
+		BB00012B0000000000000001 /* InsightsOverview.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00012B0000000000000001 /* InsightsOverview.swift */; };
+		BB0001170000000000000001 /* ScenarioLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001170000000000000001 /* ScenarioLibrary.swift */; };
+		BB0003010000000000000001 /* VideoAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0003010000000000000001 /* VideoAnalyzer.swift */; };
+		BB0003020000000000000001 /* VideoInference.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0003020000000000000001 /* VideoInference.swift */; };
+		BB0003030000000000000001 /* VideoExamples.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0003030000000000000001 /* VideoExamples.swift */; };
+		BB0003040000000000000001 /* VideoModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0003040000000000000001 /* VideoModel.swift */; };
+		BB0003050000000000000001 /* VideoStrings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0003050000000000000001 /* VideoStrings.swift */; };
+		BB0003060000000000000001 /* VideoTimeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0003060000000000000001 /* VideoTimeline.swift */; };
+		BB0003070000000000000001 /* VideoReadings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0003070000000000000001 /* VideoReadings.swift */; };
+		BB0003080000000000000001 /* VideoLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0003080000000000000001 /* VideoLibrary.swift */; };
+		BB0003090000000000000001 /* VideoScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0003090000000000000001 /* VideoScreen.swift */; };
+		BB00030A0000000000000001 /* VideoMoments.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00030A0000000000000001 /* VideoMoments.swift */; };
+		BB00030B0000000000000001 /* VideoVerdict.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00030B0000000000000001 /* VideoVerdict.swift */; };
+		BB00030D0000000000000001 /* VideoFindingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00030D0000000000000001 /* VideoFindingsStore.swift */; };
+		BB00030E0000000000000001 /* VideoWhatIf.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00030E0000000000000001 /* VideoWhatIf.swift */; };
+		BB00030F0000000000000001 /* VideoLessons.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00030F0000000000000001 /* VideoLessons.swift */; };
+		BB00030C0000000000000001 /* VideoPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00030C0000000000000001 /* VideoPlayer.swift */; };
+		BB0002090000000000000001 /* ScenarioPresets.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0002090000000000000001 /* ScenarioPresets.swift */; };
+		BB0001180000000000000001 /* GlassComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001180000000000000001 /* GlassComponents.swift */; };
+		BB0001190000000000000001 /* Backdrop.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001190000000000000001 /* Backdrop.swift */; };
+		BB0001200000000000000001 /* OutcomeCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001200000000000000001 /* OutcomeCards.swift */; };
+		BB0001210000000000000001 /* PredictDetailCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001210000000000000001 /* PredictDetailCards.swift */; };
+		BB0001160000000000000001 /* RiskDriversCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001160000000000000001 /* RiskDriversCard.swift */; };
+		BB0002020000000000000001 /* world_stats.json in Resources */ = {isa = PBXBuildFile; fileRef = AA0002020000000000000001 /* world_stats.json */; };
+		BB0002030000000000000001 /* world_geo.json in Resources */ = {isa = PBXBuildFile; fileRef = AA0002030000000000000001 /* world_geo.json */; };
+		BB0002040000000000000001 /* us_stats.json in Resources */ = {isa = PBXBuildFile; fileRef = AA0002040000000000000001 /* us_stats.json */; };
+		BB0002050000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0002050000000000000001 /* Assets.xcassets */; };
+		BB0002070000000000000001 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = AA0002070000000000000001 /* AppIcon.icon */; };
+		BB0002060000000000000001 /* AppIcon-1024.png in Resources */ = {isa = PBXBuildFile; fileRef = AA0002060000000000000001 /* AppIcon-1024.png */; };
+		BB0002080000000000000001 /* flags in Resources */ = {isa = PBXBuildFile; fileRef = AA0002080000000000000001 /* flags */; };
+		BB0003200000000000000001 /* videos in Resources */ = {isa = PBXBuildFile; fileRef = AA0003200000000000000001 /* videos */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA0001010000000000000001 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppState.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/AppState.swift; sourceTree = "<group>"; };
+		AA0001020000000000000001 /* FeatureLabels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FeatureLabels.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/FeatureLabels.swift; sourceTree = "<group>"; };
+		AA0001030000000000000001 /* Geo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Geo.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/Geo.swift; sourceTree = "<group>"; };
+		AA0001040000000000000001 /* GlobeController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = GlobeController.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/GlobeController.swift; sourceTree = "<group>"; };
+		AA0001050000000000000001 /* GlobeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = GlobeScreen.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/GlobeScreen.swift; sourceTree = "<group>"; };
+		AA0001060000000000000001 /* GlobeTextures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = GlobeTextures.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/GlobeTextures.swift; sourceTree = "<group>"; };
+		AA0001070000000000000001 /* InsightsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = InsightsScreen.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/InsightsScreen.swift; sourceTree = "<group>"; };
+		AA0001080000000000000001 /* Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Localization.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/Localization.swift; sourceTree = "<group>"; };
+		AA0001090000000000000001 /* MLEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MLEngine.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/MLEngine.swift; sourceTree = "<group>"; };
+		AA0001100000000000000001 /* ModelScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ModelScreen.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/ModelScreen.swift; sourceTree = "<group>"; };
+		AA0001110000000000000001 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Models.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/Models.swift; sourceTree = "<group>"; };
+		AA0001120000000000000001 /* PredictScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PredictScreen.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/PredictScreen.swift; sourceTree = "<group>"; };
+		AA0001130000000000000001 /* RoadRiskAtlasApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RoadRiskAtlasApp.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/RoadRiskAtlasApp.swift; sourceTree = "<group>"; };
+		AA0001140000000000000001 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RootView.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/RootView.swift; sourceTree = "<group>"; };
+		AA0001150000000000000001 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Theme.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/Theme.swift; sourceTree = "<group>"; };
+		AA0001220000000000000001 /* GlobeOverlays.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = GlobeOverlays.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/GlobeOverlays.swift; sourceTree = "<group>"; };
+		AA0001230000000000000001 /* YearTimeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = YearTimeline.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/YearTimeline.swift; sourceTree = "<group>"; };
+		AA0001240000000000000001 /* RankingPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RankingPanel.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/RankingPanel.swift; sourceTree = "<group>"; };
+		AA0001250000000000000001 /* CountryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CountryCard.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/CountryCard.swift; sourceTree = "<group>"; };
+		AA0001260000000000000001 /* Sidebar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Sidebar.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/Sidebar.swift; sourceTree = "<group>"; };
+		AA0001270000000000000001 /* CompareModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CompareModel.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/CompareModel.swift; sourceTree = "<group>"; };
+		AA0001280000000000000001 /* CompareScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CompareScreen.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/CompareScreen.swift; sourceTree = "<group>"; };
+		AA0001290000000000000001 /* CompareHeadToHead.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CompareHeadToHead.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/CompareHeadToHead.swift; sourceTree = "<group>"; };
+		AA00012A0000000000000001 /* CompareTrendCharts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CompareTrendCharts.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/CompareTrendCharts.swift; sourceTree = "<group>"; };
+		AA00012C0000000000000001 /* CompareCountryPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CompareCountryPicker.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/CompareCountryPicker.swift; sourceTree = "<group>"; };
+		AA00012D0000000000000001 /* CompareTapeCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CompareTapeCard.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/CompareTapeCard.swift; sourceTree = "<group>"; };
+		AA00012B0000000000000001 /* InsightsOverview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = InsightsOverview.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/InsightsOverview.swift; sourceTree = "<group>"; };
+		AA0001170000000000000001 /* ScenarioLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ScenarioLibrary.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/ScenarioLibrary.swift; sourceTree = "<group>"; };
+		AA0003010000000000000001 /* VideoAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoAnalyzer.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/VideoAnalyzer.swift; sourceTree = "<group>"; };
+		AA0003020000000000000001 /* VideoInference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoInference.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/VideoInference.swift; sourceTree = "<group>"; };
+		AA0003030000000000000001 /* VideoExamples.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoExamples.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/VideoExamples.swift; sourceTree = "<group>"; };
+		AA0003040000000000000001 /* VideoModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoModel.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/VideoModel.swift; sourceTree = "<group>"; };
+		AA0003050000000000000001 /* VideoStrings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoStrings.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/VideoStrings.swift; sourceTree = "<group>"; };
+		AA0003060000000000000001 /* VideoTimeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoTimeline.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/VideoTimeline.swift; sourceTree = "<group>"; };
+		AA0003070000000000000001 /* VideoReadings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoReadings.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/VideoReadings.swift; sourceTree = "<group>"; };
+		AA0003080000000000000001 /* VideoLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoLibrary.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/VideoLibrary.swift; sourceTree = "<group>"; };
+		AA0003090000000000000001 /* VideoScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoScreen.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/VideoScreen.swift; sourceTree = "<group>"; };
+		AA00030A0000000000000001 /* VideoMoments.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoMoments.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/VideoMoments.swift; sourceTree = "<group>"; };
+		AA00030B0000000000000001 /* VideoVerdict.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoVerdict.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/VideoVerdict.swift; sourceTree = "<group>"; };
+		AA00030D0000000000000001 /* VideoFindingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoFindingsStore.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/VideoFindingsStore.swift; sourceTree = "<group>"; };
+		AA00030E0000000000000001 /* VideoWhatIf.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoWhatIf.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/VideoWhatIf.swift; sourceTree = "<group>"; };
+		AA00030F0000000000000001 /* VideoLessons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoLessons.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/VideoLessons.swift; sourceTree = "<group>"; };
+		AA00030C0000000000000001 /* VideoPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VideoPlayer.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/VideoPlayer.swift; sourceTree = "<group>"; };
+		AA0002090000000000000001 /* ScenarioPresets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ScenarioPresets.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/ScenarioPresets.swift; sourceTree = "<group>"; };
+		AA0001180000000000000001 /* GlassComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = GlassComponents.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/GlassComponents.swift; sourceTree = "<group>"; };
+		AA0001190000000000000001 /* Backdrop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Backdrop.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/Backdrop.swift; sourceTree = "<group>"; };
+		AA0001200000000000000001 /* OutcomeCards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OutcomeCards.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/OutcomeCards.swift; sourceTree = "<group>"; };
+		AA0001210000000000000001 /* PredictDetailCards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PredictDetailCards.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/PredictDetailCards.swift; sourceTree = "<group>"; };
+		AA0001160000000000000001 /* RiskDriversCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RiskDriversCard.swift; path = RoadRiskAtlas/Sources/RoadRiskAtlas/RiskDriversCard.swift; sourceTree = "<group>"; };
+		AA0002020000000000000001 /* world_stats.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = world_stats.json; path = RoadRiskAtlas/Resources/data/world_stats.json; sourceTree = "<group>"; };
+		AA0002030000000000000001 /* world_geo.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = world_geo.json; path = RoadRiskAtlas/Resources/data/world_geo.json; sourceTree = "<group>"; };
+		AA0002040000000000000001 /* us_stats.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = us_stats.json; path = RoadRiskAtlas/Resources/data/us_stats.json; sourceTree = "<group>"; };
+		AA0002050000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = RoadRiskAtlas/Resources/Assets.xcassets; sourceTree = "<group>"; };
+		AA0002070000000000000001 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; name = AppIcon.icon; path = RoadRiskAtlas/Resources/AppIcon.icon; sourceTree = "<group>"; };
+		AA0002060000000000000001 /* AppIcon-1024.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "AppIcon-1024.png"; path = "RoadRiskAtlas/Resources/AppIcon-1024.png"; sourceTree = "<group>"; };
+		AA0002080000000000000001 /* flags */ = {isa = PBXFileReference; lastKnownFileType = folder; name = flags; path = RoadRiskAtlas/Resources/flags; sourceTree = "<group>"; };
+		AA0003200000000000000001 /* videos */ = {isa = PBXFileReference; lastKnownFileType = folder; name = videos; path = RoadRiskAtlas/Resources/videos; sourceTree = "<group>"; };
+		CC0000010000000000000001 /* AccidentIQ.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AccidentIQ.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DD0000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EE0000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				EE0000020000000000000001 /* Sources */,
+				EE0000030000000000000001 /* Resources */,
+				EE0000040000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EE0000020000000000000001 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				AA0001010000000000000001 /* AppState.swift */,
+				AA0001020000000000000001 /* FeatureLabels.swift */,
+				AA0001030000000000000001 /* Geo.swift */,
+				AA0001040000000000000001 /* GlobeController.swift */,
+				AA0001050000000000000001 /* GlobeScreen.swift */,
+				AA0001060000000000000001 /* GlobeTextures.swift */,
+				AA0001070000000000000001 /* InsightsScreen.swift */,
+				AA0001080000000000000001 /* Localization.swift */,
+				AA0001090000000000000001 /* MLEngine.swift */,
+				AA0001100000000000000001 /* ModelScreen.swift */,
+				AA0001110000000000000001 /* Models.swift */,
+				AA0001120000000000000001 /* PredictScreen.swift */,
+				AA0001130000000000000001 /* RoadRiskAtlasApp.swift */,
+				AA0001140000000000000001 /* RootView.swift */,
+				AA0001150000000000000001 /* Theme.swift */,
+				AA0001220000000000000001 /* GlobeOverlays.swift */,
+				AA0001230000000000000001 /* YearTimeline.swift */,
+				AA0001240000000000000001 /* RankingPanel.swift */,
+				AA0001250000000000000001 /* CountryCard.swift */,
+				AA0001260000000000000001 /* Sidebar.swift */,
+				AA0001270000000000000001 /* CompareModel.swift */,
+				AA0001280000000000000001 /* CompareScreen.swift */,
+				AA0001290000000000000001 /* CompareHeadToHead.swift */,
+				AA00012A0000000000000001 /* CompareTrendCharts.swift */,
+				AA00012C0000000000000001 /* CompareCountryPicker.swift */,
+				AA00012D0000000000000001 /* CompareTapeCard.swift */,
+				AA00012B0000000000000001 /* InsightsOverview.swift */,
+				AA0001170000000000000001 /* ScenarioLibrary.swift */,
+				AA0002090000000000000001 /* ScenarioPresets.swift */,
+				AA0001180000000000000001 /* GlassComponents.swift */,
+				AA0001190000000000000001 /* Backdrop.swift */,
+				AA0001200000000000000001 /* OutcomeCards.swift */,
+				AA0001210000000000000001 /* PredictDetailCards.swift */,
+				AA0001160000000000000001 /* RiskDriversCard.swift */,
+				AA0003010000000000000001 /* VideoAnalyzer.swift */,
+				AA0003020000000000000001 /* VideoInference.swift */,
+				AA0003030000000000000001 /* VideoExamples.swift */,
+				AA0003040000000000000001 /* VideoModel.swift */,
+				AA0003050000000000000001 /* VideoStrings.swift */,
+				AA0003060000000000000001 /* VideoTimeline.swift */,
+				AA0003070000000000000001 /* VideoReadings.swift */,
+				AA0003080000000000000001 /* VideoLibrary.swift */,
+				AA0003090000000000000001 /* VideoScreen.swift */,
+				AA00030A0000000000000001 /* VideoMoments.swift */,
+				AA00030B0000000000000001 /* VideoVerdict.swift */,
+				AA00030D0000000000000001 /* VideoFindingsStore.swift */,
+				AA00030E0000000000000001 /* VideoWhatIf.swift */,
+				AA00030F0000000000000001 /* VideoLessons.swift */,
+				AA00030C0000000000000001 /* VideoPlayer.swift */,
+			);
+			name = Sources;
+			sourceTree = "<group>";
+		};
+		EE0000030000000000000001 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AA0002070000000000000001 /* AppIcon.icon */,
+				AA0002050000000000000001 /* Assets.xcassets */,
+				AA0002060000000000000001 /* AppIcon-1024.png */,
+				AA0002020000000000000001 /* world_stats.json */,
+				AA0002030000000000000001 /* world_geo.json */,
+				AA0002040000000000000001 /* us_stats.json */,
+				AA0002080000000000000001 /* flags */,
+				AA0003200000000000000001 /* videos */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		EE0000040000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CC0000010000000000000001 /* AccidentIQ.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FF0000010000000000000001 /* RoadRiskAtlas */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 110000030000000000000001 /* Build configuration list for PBXNativeTarget "RoadRiskAtlas" */;
+			buildPhases = (
+				FF0000020000000000000001 /* Sources */,
+				DD0000010000000000000001 /* Frameworks */,
+				FF0000030000000000000001 /* Resources */,
+				FF0000040000000000000001 /* Bundle ML */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RoadRiskAtlas;
+			productName = AccidentIQ;
+			productReference = CC0000010000000000000001 /* AccidentIQ.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2710;
+				TargetAttributes = {
+					FF0000010000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 110000010000000000000001 /* Build configuration list for PBXProject "AccidentIQ" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ar,
+				Base,
+			);
+			mainGroup = EE0000010000000000000001;
+			productRefGroup = EE0000040000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FF0000010000000000000001 /* RoadRiskAtlas */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FF0000030000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB0002070000000000000001 /* AppIcon.icon in Resources */,
+				BB0002050000000000000001 /* Assets.xcassets in Resources */,
+				BB0002060000000000000001 /* AppIcon-1024.png in Resources */,
+				BB0002020000000000000001 /* world_stats.json in Resources */,
+				BB0002030000000000000001 /* world_geo.json in Resources */,
+				BB0002040000000000000001 /* us_stats.json in Resources */,
+				BB0002080000000000000001 /* flags in Resources */,
+				BB0003200000000000000001 /* videos in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		FF0000040000000000000001 /* Bundle ML */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle ML";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -eu\n/usr/bin/python3 \"${SRCROOT}/RoadRiskAtlas/tools/bundle_ml.py\" --starter \"${SRCROOT}/road_accident_ml_starter\" --resources \"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}\"\ntouch \"${TARGET_BUILD_DIR}/${WRAPPER_NAME}\"\n/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -f \"${TARGET_BUILD_DIR}/${WRAPPER_NAME}\" >/dev/null 2>&1 || true\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FF0000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB0001010000000000000001 /* AppState.swift in Sources */,
+				BB0001020000000000000001 /* FeatureLabels.swift in Sources */,
+				BB0001030000000000000001 /* Geo.swift in Sources */,
+				BB0001040000000000000001 /* GlobeController.swift in Sources */,
+				BB0001050000000000000001 /* GlobeScreen.swift in Sources */,
+				BB0001060000000000000001 /* GlobeTextures.swift in Sources */,
+				BB0001070000000000000001 /* InsightsScreen.swift in Sources */,
+				BB0001080000000000000001 /* Localization.swift in Sources */,
+				BB0001090000000000000001 /* MLEngine.swift in Sources */,
+				BB0001100000000000000001 /* ModelScreen.swift in Sources */,
+				BB0001110000000000000001 /* Models.swift in Sources */,
+				BB0001120000000000000001 /* PredictScreen.swift in Sources */,
+				BB0001130000000000000001 /* RoadRiskAtlasApp.swift in Sources */,
+				BB0001140000000000000001 /* RootView.swift in Sources */,
+				BB0001150000000000000001 /* Theme.swift in Sources */,
+				BB0001220000000000000001 /* GlobeOverlays.swift in Sources */,
+				BB0001230000000000000001 /* YearTimeline.swift in Sources */,
+				BB0001240000000000000001 /* RankingPanel.swift in Sources */,
+				BB0001250000000000000001 /* CountryCard.swift in Sources */,
+				BB0001260000000000000001 /* Sidebar.swift in Sources */,
+				BB0001270000000000000001 /* CompareModel.swift in Sources */,
+				BB0001280000000000000001 /* CompareScreen.swift in Sources */,
+				BB0001290000000000000001 /* CompareHeadToHead.swift in Sources */,
+				BB00012A0000000000000001 /* CompareTrendCharts.swift in Sources */,
+				BB00012C0000000000000001 /* CompareCountryPicker.swift in Sources */,
+				BB00012D0000000000000001 /* CompareTapeCard.swift in Sources */,
+				BB00012B0000000000000001 /* InsightsOverview.swift in Sources */,
+				BB0001170000000000000001 /* ScenarioLibrary.swift in Sources */,
+				BB0003010000000000000001 /* VideoAnalyzer.swift in Sources */,
+				BB0003020000000000000001 /* VideoInference.swift in Sources */,
+				BB0003030000000000000001 /* VideoExamples.swift in Sources */,
+				BB0003040000000000000001 /* VideoModel.swift in Sources */,
+				BB0003050000000000000001 /* VideoStrings.swift in Sources */,
+				BB0003060000000000000001 /* VideoTimeline.swift in Sources */,
+				BB0003070000000000000001 /* VideoReadings.swift in Sources */,
+				BB0003080000000000000001 /* VideoLibrary.swift in Sources */,
+				BB0003090000000000000001 /* VideoScreen.swift in Sources */,
+				BB00030A0000000000000001 /* VideoMoments.swift in Sources */,
+				BB00030B0000000000000001 /* VideoVerdict.swift in Sources */,
+				BB00030D0000000000000001 /* VideoFindingsStore.swift in Sources */,
+				BB00030E0000000000000001 /* VideoWhatIf.swift in Sources */,
+				BB00030F0000000000000001 /* VideoLessons.swift in Sources */,
+				BB00030C0000000000000001 /* VideoPlayer.swift in Sources */,
+				BB0002090000000000000001 /* ScenarioPresets.swift in Sources */,
+				BB0001180000000000000001 /* GlassComponents.swift in Sources */,
+				BB0001190000000000000001 /* Backdrop.swift in Sources */,
+				BB0001200000000000000001 /* OutcomeCards.swift in Sources */,
+				BB0001210000000000000001 /* PredictDetailCards.swift in Sources */,
+				BB0001160000000000000001 /* RiskDriversCard.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		110000020000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		110000020000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		110000040000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = AccidentIQ;
+				INFOPLIST_KEY_CFBundleIconFile = AppIcon;
+				INFOPLIST_KEY_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_CFBundleName = AccidentIQ;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSHighResolutionCapable = YES;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.accidentiq.app;
+				PRODUCT_NAME = AccidentIQ;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		110000040000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = AccidentIQ;
+				INFOPLIST_KEY_CFBundleIconFile = AppIcon;
+				INFOPLIST_KEY_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_CFBundleName = AccidentIQ;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSHighResolutionCapable = YES;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.accidentiq.app;
+				PRODUCT_NAME = AccidentIQ;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		110000010000000000000001 /* Build configuration list for PBXProject "AccidentIQ" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				110000020000000000000001 /* Debug */,
+				110000020000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		110000030000000000000001 /* Build configuration list for PBXNativeTarget "RoadRiskAtlas" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				110000040000000000000001 /* Debug */,
+				110000040000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000010000000000000001 /* Project object */;
+}

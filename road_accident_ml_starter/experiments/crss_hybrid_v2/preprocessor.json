@@ -1,0 +1,346 @@
+{
+  "categorical": [
+    "region",
+    "urbanicity",
+    "day_of_week",
+    "light",
+    "weather",
+    "surface",
+    "alignment",
+    "junction",
+    "trafficway",
+    "road_user",
+    "counterpart",
+    "collision_type",
+    "impact_point",
+    "rollover",
+    "vehicles_involved",
+    "person_role",
+    "age_group",
+    "sex",
+    "protection",
+    "airbag",
+    "ejection"
+  ],
+  "vocab": {
+    "region": [
+      "northeast",
+      "midwest",
+      "south",
+      "west"
+    ],
+    "urbanicity": [
+      "urban",
+      "rural"
+    ],
+    "day_of_week": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "unknown"
+    ],
+    "light": [
+      "daylight",
+      "dawn_dusk",
+      "dark_lit",
+      "dark_unlit",
+      "unknown"
+    ],
+    "weather": [
+      "clear",
+      "cloudy",
+      "rain",
+      "snow_sleet",
+      "fog",
+      "other",
+      "unknown"
+    ],
+    "surface": [
+      "dry",
+      "wet",
+      "snow_ice",
+      "other",
+      "unknown"
+    ],
+    "alignment": [
+      "straight",
+      "curve",
+      "unknown"
+    ],
+    "junction": [
+      "non_junction",
+      "intersection",
+      "driveway",
+      "interchange",
+      "other",
+      "unknown"
+    ],
+    "trafficway": [
+      "undivided",
+      "divided",
+      "one_way",
+      "ramp",
+      "unknown"
+    ],
+    "road_user": [
+      "car",
+      "suv",
+      "van",
+      "pickup",
+      "large_truck",
+      "bus",
+      "motorcycle",
+      "pedestrian",
+      "cyclist",
+      "other"
+    ],
+    "counterpart": [
+      "none",
+      "car",
+      "light_truck",
+      "heavy",
+      "motorcycle",
+      "other"
+    ],
+    "collision_type": [
+      "rear_end",
+      "head_on",
+      "angle",
+      "sideswipe",
+      "other_vehicle",
+      "fixed_object",
+      "rollover",
+      "pedestrian_cyclist",
+      "parked_vehicle",
+      "other",
+      "unknown"
+    ],
+    "impact_point": [
+      "front",
+      "left",
+      "right",
+      "rear",
+      "top_under",
+      "non_collision",
+      "unknown"
+    ],
+    "rollover": [
+      "no",
+      "yes",
+      "unknown"
+    ],
+    "vehicles_involved": [
+      "1",
+      "2",
+      "3_plus"
+    ],
+    "person_role": [
+      "driver",
+      "front_passenger",
+      "rear_passenger",
+      "other_occupant",
+      "non_motorist"
+    ],
+    "age_group": [
+      "0_14",
+      "15_24",
+      "25_44",
+      "45_64",
+      "65_74",
+      "75_plus",
+      "unknown"
+    ],
+    "sex": [
+      "male",
+      "female",
+      "unknown"
+    ],
+    "protection": [
+      "belt",
+      "child_seat",
+      "none",
+      "helmet",
+      "no_helmet",
+      "not_applicable",
+      "unknown"
+    ],
+    "airbag": [
+      "deployed",
+      "not_deployed",
+      "not_applicable",
+      "unknown"
+    ],
+    "ejection": [
+      "not_ejected",
+      "ejected",
+      "not_applicable",
+      "unknown"
+    ]
+  },
+  "numeric": [
+    "hour",
+    "speed_limit",
+    "vehicle_age"
+  ],
+  "quantile_values": {
+    "hour": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      18.0,
+      19.0,
+      20.0,
+      21.0,
+      22.0,
+      23.0
+    ],
+    "speed_limit": [
+      5.0,
+      15.0,
+      20.0,
+      25.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      80.0
+    ],
+    "vehicle_age": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      18.0,
+      19.0,
+      20.0,
+      21.0,
+      22.0,
+      23.0,
+      24.0,
+      25.0,
+      26.0,
+      27.0,
+      30.0,
+      40.0
+    ]
+  },
+  "quantile_probs": {
+    "hour": [
+      0.0058823529411764705,
+      0.0196078431372549,
+      0.03137254901960784,
+      0.0392156862745098,
+      0.045098039215686274,
+      0.056862745098039215,
+      0.07647058823529412,
+      0.10980392156862746,
+      0.15294117647058825,
+      0.19215686274509802,
+      0.23137254901960788,
+      0.2784313725490195,
+      0.3333333333333333,
+      0.39411764705882363,
+      0.4627450980392158,
+      0.5411764705882351,
+      0.625490196078431,
+      0.7137254901960786,
+      0.7941176470588238,
+      0.8549019607843138,
+      0.9000000000000001,
+      0.9372549019607843,
+      0.9686274509803922,
+      0.9921568627450981
+    ],
+    "speed_limit": [
+      0.0,
+      0.0058823529411764705,
+      0.013725490196078431,
+      0.06666666666666668,
+      0.1509803921568627,
+      0.28431372549019623,
+      0.43921568627450985,
+      0.6058823529411769,
+      0.7352941176470589,
+      0.8098039215686278,
+      0.8745098039215687,
+      0.9117647058823531,
+      0.9686274509803922,
+      1.0
+    ],
+    "vehicle_age": [
+      0.02549019607843137,
+      0.09215686274509806,
+      0.16862745098039222,
+      0.24705882352941172,
+      0.3294117647058823,
+      0.4000000000000001,
+      0.4568627450980393,
+      0.5098039215686274,
+      0.5588235294117646,
+      0.6019607843137255,
+      0.6392156862745099,
+      0.6745098039215687,
+      0.7098039215686275,
+      0.7470588235294118,
+      0.7862745098039214,
+      0.8215686274509802,
+      0.8529411764705883,
+      0.8823529411764708,
+      0.907843137254902,
+      0.9274509803921569,
+      0.9431372549019608,
+      0.9568627450980393,
+      0.9666666666666667,
+      0.9745098039215686,
+      0.9803921568627451,
+      0.984313725490196,
+      0.9882352941176471,
+      0.9921568627450981,
+      0.996078431372549,
+      1.0
+    ]
+  },
+  "medians": {
+    "hour": 15.0,
+    "speed_limit": 45.0,
+    "vehicle_age": 7.0
+  }
+}
