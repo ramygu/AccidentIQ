@@ -24,7 +24,7 @@ When a crash happens, how badly is a person likely to be hurt? AccidentIQ estima
 (**uninjured, minor, serious, fatal**) for one person in a police-reported US crash, and shows which factors raise or
 lower that chance.
 
-The model learned from **752,334 people** in **318,965 crashes** recorded by the US National Highway Traffic Safety
+The model was trained, tuned and tested on records of **752,334 people** in **318,965 crashes** recorded by the US National Highway Traffic Safety
 Administration (NHTSA) from 2019 to 2024. The model and the video analysis run on the Mac itself; no crash data or
 video is sent to a cloud service. The interface is available in English and Arabic, with full right-to-left layout.
 
